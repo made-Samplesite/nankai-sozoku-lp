@@ -555,3 +555,4 @@ ol,ul{list-style:none}
 @media (max-width:600px){#soudan .wpcf7-checkbox,#soudan .sf__two{grid-template-columns:1fr}}
 /* 2026-12-02 ご相談の例を一旦非表示：担当者のメッセージだけを中央に */
 .voice.voice--solo{grid-template-columns:minmax(0,1fr);max-width:760px}
+.voice__staff.voice__staff--noface{grid-template-columns:1fr}
