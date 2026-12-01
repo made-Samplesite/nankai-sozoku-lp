@@ -553,3 +553,5 @@ ol,ul{list-style:none}
 #soudan .sf__two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .wpcf7-form .req.is-off{background:var(--muted)}
 @media (max-width:600px){#soudan .wpcf7-checkbox,#soudan .sf__two{grid-template-columns:1fr}}
+/* 2026-12-02 ご相談の例を一旦非表示：担当者のメッセージだけを中央に */
+.voice.voice--solo{grid-template-columns:minmax(0,1fr);max-width:760px}
